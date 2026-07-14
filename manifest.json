@@ -1,0 +1,61 @@
+{
+  "metric": "per-exped Spearman corr vs target_everest_20",
+  "selection": "top 5 by corr_sharpe on 200-exped embargoed holdout",
+  "models": [
+    {
+      "rank": 1,
+      "name": "lgbm_target_makalu_60",
+      "artifact": "models/lgbm_target_makalu_60.pkl",
+      "corr_mean": 0.14843,
+      "corr_std": 0.15476,
+      "corr_sharpe": 0.9591,
+      "hit_rate": 0.82,
+      "n_expeds": 200,
+      "bytes": 478842
+    },
+    {
+      "rank": 2,
+      "name": "catboost_target_makalu_60",
+      "artifact": "models/catboost_target_makalu_60.pkl",
+      "corr_mean": 0.15565,
+      "corr_std": 0.16757,
+      "corr_sharpe": 0.9289,
+      "hit_rate": 0.845,
+      "n_expeds": 200,
+      "bytes": 1747371
+    },
+    {
+      "rank": 3,
+      "name": "lgbm_tuned_target_makalu_60",
+      "artifact": "models/lgbm_tuned_target_makalu_60.pkl",
+      "corr_mean": 0.1285,
+      "corr_std": 0.14148,
+      "corr_sharpe": 0.9083,
+      "hit_rate": 0.83,
+      "n_expeds": 200,
+      "bytes": 1203551
+    },
+    {
+      "rank": 4,
+      "name": "xgb_target_makalu_60",
+      "artifact": "models/xgb_target_makalu_60.pkl",
+      "corr_mean": 0.13803,
+      "corr_std": 0.15332,
+      "corr_sharpe": 0.9003,
+      "hit_rate": 0.79,
+      "n_expeds": 200,
+      "bytes": 6550947
+    },
+    {
+      "rank": 5,
+      "name": "lgbm_target_everest_60",
+      "artifact": "models/lgbm_target_everest_60.pkl",
+      "corr_mean": 0.15385,
+      "corr_std": 0.17654,
+      "corr_sharpe": 0.8715,
+      "hit_rate": 0.84,
+      "n_expeds": 200,
+      "bytes": 477333
+    }
+  ]
+}
